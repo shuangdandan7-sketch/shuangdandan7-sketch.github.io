@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>这个网站是怎么工作的 · 我的思考</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<div class="post-wrap">
+<div class="post-top"><a href="../index.html">← 我的思考</a><span class="muted">2026-12-16</span></div>
+<h1 class="post-title">这个网站是怎么工作的</h1>
+<div class="post-meta">
+<div class="row"><span class="k">日期:</span><span>2026-12-16</span></div>
+<div class="row"><span class="k">标签:</span><span>网站 说明</span></div>
+<div class="row"><span class="k">字数:</span><span>369</span></div>
+</div>
+<div class="post-body"><p>这个网站没有服务器，也没有账号。它由两部分组成：</p>
+<ul><li>「文章」文件夹里的 Markdown 文件，是全部内容</li><li>「网站」文件夹里的 HTML 文件，是自动生成的阅读界面</li></ul>
+<p>写作和发布的流程是：</p>
+<ol><li>在「文章」文件夹里新建一个 <code>.md</code> 文件，或者复制一个现有的改</li><li>文件开头可以写标题、日期、标签、摘要四行，都不写也能用</li><li>双击「生成网站」对应的脚本，重新生成</li><li>打开「网站/index.html」，就能看到新文章</li></ol>
+<h2>文件名规则</h2>
+<p>文件名建议以日期开头，比如 <code>2026-12-16-标题.md</code>。生成时会用日期排序，去掉日期后的部分作为网址的一部分。</p>
+<h2>正文格式</h2>
+<p>正文支持简单的 Markdown：用 <code>##</code> 表示小标题，用 <code>-</code> 表示列表，用 <code><strong>文字</strong></code> 表示加粗。不写任何标记就是普通段落。</p>
+<p>写完这篇说明之后，这篇和下一篇示例都可以删掉，或者改掉内容当成自己的第一篇。</p></div>
+<nav class="post-foot">
+<span class="muted">已经是最新一篇</span>
+<a href="记录比记录的内容重要.html">下一篇：记录比记录的内容重要 →</a>
+</nav></div></body></html>
